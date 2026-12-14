@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuyBee - Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>BuyBee<span>.</span></h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#cart">Cart 🛒 <span id="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Find Your Favorites.</h1>
+        <p>Discover products you'll love, all in one place.</p>
+        <a href="#products">Explore Products</a>
+    </section>
+
+    <section class="products-section" id="products">
+        <p class="label">OUR COLLECTION</p>
+        <h2>Featured Products</h2>
+
+        <div class="product-container" id="product-list"></div>
+    </section>
+
+    <section class="cart-section" id="cart">
+        <p class="label">YOUR SELECTION</p>
+        <h2>Shopping Cart</h2>
+
+        <div class="cart-container">
+            <div id="cart-items"></div>
+
+            <div class="summary">
+                <h3>Order Summary</h3>
+                <p>Total Items: <span id="total-items">0</span></p>
+                <p>Delivery: Free</p>
+                <hr>
+                <h3>Total: <span id="total-price">₹0</span></h3>
+                <button id="checkout">Checkout</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 ShopEase. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
